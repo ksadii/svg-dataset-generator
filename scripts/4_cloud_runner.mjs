@@ -95,8 +95,8 @@ async function loadProcessedShas() {
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 function buildPrompt(iconsBatch) {
-    let prompt = `You are a UI icon expert. You receive a BATCH of ${iconsBatch.length} icons. For each, you get its original FILENAME, its SVG code and a \`sha\` identifier.
-Return ONLY a JSON array (length ${iconsBatch.length}). Do not write markdown blocks (\`\`\`json), just the raw JSON array.
+    let prompt = `You are a UI icon expert. You receive a BATCH of ${iconsBatch.length} icons. For each, you get its original FILENAME, its SVG code and a `sha` identifier.
+Return ONLY a JSON array (length ${iconsBatch.length}). Do not write markdown blocks (```json), just the raw JSON array.
 Each element MUST match exactly this structure:
 {
   "sha": "<the identifier given>",
@@ -109,13 +109,13 @@ Each element MUST match exactly this structure:
 
 CRITICAL RULES:
 1. Pay close attention to the FILENAME. If the filename says "right", the icon points or aligns RIGHT. Do NOT hallucinate "left" if the file says "right" (and vice-versa).
-2. Look EXACTLY at the SVG code structure. If the SVG uses filled rectangles/polygons (e.g. \`h16v4H2z\`) or lacks a \`stroke\` attribute, it is a FILLED style or uses filled geometric shapes. DO NOT hallucinate that it has a "2px stroke width" if the SVG relies on \`fill\` and not \`stroke\`. Only mention stroke width if the code explicitly implies a line-drawn stroke.
-3. COUNT the exact number of \`<path>\`, \`<circle>\`, \`<rect>\`, \`<line>\`, \`<polygon>\` tags in the SVG. Do NOT hallucinate "the third path" or "the second path" if there are fewer path tags in the code. Your \`thought\` process MUST match the actual physical number of XML tags!
-4. Pay attention to the EXACT END of a path string. If a path ends with a curve \`...-9.435\` or \`z\`, that is its ending. Do not hallucinate that a command from the middle of the string (like \`h24\`) is the end.
-5. If a single \`<path>\` uses multiple \`M\` or \`m\` commands, it is drawing multiple disconnected shapes or cutting out holes (like eyes in a face) using SVGO's path merging. Explicitly describe this as "a single path using multiple move-to commands to draw both the main shape and cutouts/details".
-6. PATH-TRACED STROKES (SIMULATED OUTLINES): If the filename implies "outlined" but the SVG code LACKS \`stroke\` and \`stroke-width\` attributes, it means the stroke was converted to a filled path boundary (e.g., drawing the top edge, wrapping around, and returning via the bottom edge). DO NOT mention "stroke width" in the prompt or composition. You MUST state: "Outlined style simulated using a filled polygon path, no explicit strokes". In the thought section, explain that the path traces the perimeter/boundary of the lines rather than drawing a single stroked line.
+2. Look EXACTLY at the SVG code structure. If the SVG uses filled rectangles/polygons (e.g. `h16v4H2z`) or lacks a `stroke` attribute, it is a FILLED style or uses filled geometric shapes. DO NOT hallucinate that it has a "2px stroke width" if the SVG relies on `fill` and not `stroke`. Only mention stroke width if the code explicitly implies a line-drawn stroke.
+3. COUNT the exact number of `<path>`, `<circle>`, `<rect>`, `<line>`, `<polygon>` tags in the SVG. Do NOT hallucinate "the third path" or "the second path" if there are fewer path tags in the code. Your `thought` process MUST match the actual physical number of XML tags!
+4. Pay attention to the EXACT END of a path string. If a path ends with a curve `...-9.435` or `z`, that is its ending. Do not hallucinate that a command from the middle of the string (like `h24`) is the end.
+5. If a single `<path>` uses multiple `M` or `m` commands, it is drawing multiple disconnected shapes or cutting out holes (like eyes in a face) using SVGO's path merging. Explicitly describe this as "a single path using multiple move-to commands to draw both the main shape and cutouts/details".
+6. PATH-TRACED STROKES (SIMULATED OUTLINES): If the filename implies "outlined" but the SVG code LACKS `stroke` and `stroke-width` attributes, it means the stroke was converted to a filled path boundary (e.g., drawing the top edge, wrapping around, and returning via the bottom edge). DO NOT mention "stroke width" in the prompt or composition. You MUST state: "Outlined style simulated using a filled polygon path, no explicit strokes". In the thought section, explain that the path traces the perimeter/boundary of the lines rather than drawing a single stroked line.
 7. IMPLICIT GEOMETRY: When a path draws a simulated stroke, it has to draw one side, trace the point, and return along the other side. Correctly identify this "return" journey in the path commands instead of assuming it's a simple straight line.
-8. NEGATIVE SPACE & HOLES: If a path uses \`evenodd\` fill-rule or multiple \`M\`/\`m\` commands where one shape is inside another, it is cutting out a hole (negative space). Do NOT describe this as an overlapping shape on top of another; explicitly note the cutout/hole effect.
+8. NEGATIVE SPACE & HOLES: If a path uses `evenodd` fill-rule or multiple `M`/`m` commands where one shape is inside another, it is cutting out a hole (negative space). Do NOT describe this as an overlapping shape on top of another; explicitly note the cutout/hole effect.
 
 Here are the icons to process:\n\n`;
 
@@ -148,7 +148,7 @@ async function processBatch(batch, keyManager) {
             const response = await fetchNode(NIM_API_URL, {
                 method: "POST",
                 headers: {
-                    "Authorization": \`Bearer \${apiKey}\`,
+                    "Authorization": `Bearer ${apiKey}`,
                     "Accept": "application/json",
                     "Content-Type": "application/json"
                 },
@@ -159,14 +159,14 @@ async function processBatch(batch, keyManager) {
 
             if (!response.ok) {
                 if (response.status === 429) throw new Error("429 Too Many Requests");
-                throw new Error(\`HTTP \${response.status}: \${await response.text()}\`);
+                throw new Error(`HTTP ${response.status}: ${await response.text()}`);
             }
 
             const data = await response.json();
             let contentText = data.choices[0].message.content.trim();
             
-            if (contentText.startsWith("\`\`\`")) {
-                contentText = contentText.replace(/^\`\`\`json/i, '').replace(/^\`\`\`/, '').replace(/\`\`\`$/, '').trim();
+            if (contentText.startsWith("```")) {
+                contentText = contentText.replace(/^```json/i, '').replace(/^```/, '').replace(/```$/, '').trim();
             }
 
             const parsedArray = JSON.parse(contentText);
@@ -176,12 +176,12 @@ async function processBatch(batch, keyManager) {
             let retryDelay = Math.min(2000 * Math.pow(2, attempt - 1), 60000);
             if (error.message.includes("429") && attempt >= 5) {
                 retryDelay = 60000;
-                console.log(\`[Błąd Batcha] Próba \${attempt} zawiodła (429). Czekam 60s...\`);
+                console.log(`[Błąd Batcha] Próba ${attempt} zawiodła (429). Czekam 60s...`);
             } else if ((error.name === "SyntaxError" || error.message.includes("JSON")) && attempt >= 3) {
-                console.log(\`[Błąd Batcha] Trwale zepsuty JSON: \${error.message}. Pomijam paczkę!\`);
+                console.log(`[Błąd Batcha] Trwale zepsuty JSON: ${error.message}. Pomijam paczkę!`);
                 return [];
             } else {
-                console.log(\`[Błąd Batcha] Próba \${attempt} zawiodła: \${error.message}. Ponawiam za \${retryDelay}ms...\`);
+                console.log(`[Błąd Batcha] Próba ${attempt} zawiodła: ${error.message}. Ponawiam za ${retryDelay}ms...`);
             }
             await sleep(retryDelay);
         }
@@ -192,7 +192,7 @@ async function processBatch(batch, keyManager) {
 // MAIN
 // ----------------------------------------------------
 async function main() {
-    console.log(\`====== CHMURA GITHUB ACTIONS - WORKER \${shardIndex}/\${totalShards} ======\`);
+    console.log(`====== CHMURA GITHUB ACTIONS - WORKER ${shardIndex}/${totalShards} ======`);
     
     // Auto-stop after 5 hours and 20 minutes to commit gracefully before 6h limit
     const SCRIPT_START_TIME = Date.now();
@@ -208,7 +208,7 @@ async function main() {
     const keyManager = new KeyManager(keys);
 
     const processedShas = await loadProcessedShas();
-    console.log(\`[Worker \${shardIndex}] Już przetworzonych w \${DATASET_FILE}: \${processedShas.size}\`);
+    console.log(`[Worker ${shardIndex}] Już przetworzonych w ${DATASET_FILE}: ${processedShas.size}`);
 
     let files = (await fs.readdir(RAW_DATA_DIR)).filter(f => f.endsWith('.svg'));
     files.sort(); 
@@ -218,7 +218,7 @@ async function main() {
     const endIndex = startIndex + chunkSize;
     files = files.slice(startIndex, endIndex);
     
-    console.log(\`[Worker \${shardIndex}] Przypisane pliki: \${files.length} (od indeksu \${startIndex} do \${endIndex})\`);
+    console.log(`[Worker ${shardIndex}] Przypisane pliki: ${files.length} (od indeksu ${startIndex} do ${endIndex})`);
 
     const pendingIcons = [];
     for (const file of files) {
@@ -230,9 +230,9 @@ async function main() {
         }
     }
 
-    console.log(\`[Worker \${shardIndex}] Pozostało ikon w tym chunku do przetworzenia: \${pendingIcons.length}\`);
+    console.log(`[Worker ${shardIndex}] Pozostało ikon w tym chunku do przetworzenia: ${pendingIcons.length}`);
     if (pendingIcons.length === 0) {
-        console.log(\`[Worker \${shardIndex}] Wszystko zrobione! Kończę pracę.\`);
+        console.log(`[Worker ${shardIndex}] Wszystko zrobione! Kończę pracę.`);
         return;
     }
 
@@ -243,7 +243,7 @@ async function main() {
         while (currentIndex < pendingIcons.length) {
             // Check time limit
             if (Date.now() - SCRIPT_START_TIME > MAX_RUN_TIME) {
-                console.log(\`[Worker \${shardIndex}] OSIGNIĘTO LIMIT CZASU (5h 20m). Bezpieczne zatrzymywanie...\`);
+                console.log(`[Worker ${shardIndex}] OSIGNIĘTO LIMIT CZASU (5h 20m). Bezpieczne zatrzymywanie...`);
                 return;
             }
 
@@ -267,19 +267,19 @@ async function main() {
                 }
                 if (appendString) {
                     await fs.appendFile(DATASET_FILE, appendString, 'utf8');
-                    console.log(\`[Worker \${shardIndex}-\${workerId}] Zapisano paczkę. Łącznie w sesji: \${savedCount}\`);
+                    console.log(`[Worker ${shardIndex}-${workerId}] Zapisano paczkę. Łącznie w sesji: ${savedCount}`);
                 }
             }
         }
     }
 
-    console.log(\`[Worker \${shardIndex}] Startujemy z \${CONCURRENCY} wątkami.\`);
+    console.log(`[Worker ${shardIndex}] Startujemy z ${CONCURRENCY} wątkami.`);
     const promises = [];
     for (let i = 1; i <= CONCURRENCY; i++) {
         promises.push(worker(i));
     }
     await Promise.all(promises);
-    console.log(\`[Worker \${shardIndex}] 🎉 Praca zakończona!\`);
+    console.log(`[Worker ${shardIndex}] 🎉 Praca zakończona!`);
 }
 
 main().catch(console.error);
