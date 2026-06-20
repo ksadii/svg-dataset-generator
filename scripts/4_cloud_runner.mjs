@@ -95,8 +95,8 @@ async function loadProcessedShas() {
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 function buildPrompt(iconsBatch) {
-    let prompt = `You are a UI icon expert. You receive a BATCH of ${iconsBatch.length} icons. For each, you get its original FILENAME, its SVG code and a `sha` identifier.
-Return ONLY a JSON array (length ${iconsBatch.length}). Do not write markdown blocks (```json), just the raw JSON array.
+    let prompt = `You are a UI icon expert. You receive a BATCH of ${iconsBatch.length} icons. For each, you get its original FILENAME, its SVG code and a \`sha\` identifier.
+Return ONLY a JSON array (length ${iconsBatch.length}). Do not write markdown blocks (\`\`\`json), just the raw JSON array.
 Each element MUST match exactly this structure:
 {
   "sha": "<the identifier given>",
@@ -109,13 +109,13 @@ Each element MUST match exactly this structure:
 
 CRITICAL RULES:
 1. Pay close attention to the FILENAME. If the filename says "right", the icon points or aligns RIGHT. Do NOT hallucinate "left" if the file says "right" (and vice-versa).
-2. Look EXACTLY at the SVG code structure. If the SVG uses filled rectangles/polygons (e.g. `h16v4H2z`) or lacks a `stroke` attribute, it is a FILLED style or uses filled geometric shapes. DO NOT hallucinate that it has a "2px stroke width" if the SVG relies on `fill` and not `stroke`. Only mention stroke width if the code explicitly implies a line-drawn stroke.
-3. COUNT the exact number of `<path>`, `<circle>`, `<rect>`, `<line>`, `<polygon>` tags in the SVG. Do NOT hallucinate "the third path" or "the second path" if there are fewer path tags in the code. Your `thought` process MUST match the actual physical number of XML tags!
-4. Pay attention to the EXACT END of a path string. If a path ends with a curve `...-9.435` or `z`, that is its ending. Do not hallucinate that a command from the middle of the string (like `h24`) is the end.
-5. If a single `<path>` uses multiple `M` or `m` commands, it is drawing multiple disconnected shapes or cutting out holes (like eyes in a face) using SVGO's path merging. Explicitly describe this as "a single path using multiple move-to commands to draw both the main shape and cutouts/details".
-6. PATH-TRACED STROKES (SIMULATED OUTLINES): If the filename implies "outlined" but the SVG code LACKS `stroke` and `stroke-width` attributes, it means the stroke was converted to a filled path boundary (e.g., drawing the top edge, wrapping around, and returning via the bottom edge). DO NOT mention "stroke width" in the prompt or composition. You MUST state: "Outlined style simulated using a filled polygon path, no explicit strokes". In the thought section, explain that the path traces the perimeter/boundary of the lines rather than drawing a single stroked line.
+2. Look EXACTLY at the SVG code structure. If the SVG uses filled rectangles/polygons (e.g. \`h16v4H2z\`) or lacks a \`stroke\` attribute, it is a FILLED style or uses filled geometric shapes. DO NOT hallucinate that it has a "2px stroke width" if the SVG relies on \`fill\` and not \`stroke\`. Only mention stroke width if the code explicitly implies a line-drawn stroke.
+3. COUNT the exact number of \`<path>\`, \`<circle>\`, \`<rect>\`, \`<line>\`, \`<polygon>\` tags in the SVG. Do NOT hallucinate "the third path" or "the second path" if there are fewer path tags in the code. Your \`thought\` process MUST match the actual physical number of XML tags!
+4. Pay attention to the EXACT END of a path string. If a path ends with a curve \`...-9.435\` or \`z\`, that is its ending. Do not hallucinate that a command from the middle of the string (like \`h24\`) is the end.
+5. If a single \`<path>\` uses multiple \`M\` or \`m\` commands, it is drawing multiple disconnected shapes or cutting out holes (like eyes in a face) using SVGO's path merging. Explicitly describe this as "a single path using multiple move-to commands to draw both the main shape and cutouts/details".
+6. PATH-TRACED STROKES (SIMULATED OUTLINES): If the filename implies "outlined" but the SVG code LACKS \`stroke\` and \`stroke-width\` attributes, it means the stroke was converted to a filled path boundary (e.g., drawing the top edge, wrapping around, and returning via the bottom edge). DO NOT mention "stroke width" in the prompt or composition. You MUST state: "Outlined style simulated using a filled polygon path, no explicit strokes". In the thought section, explain that the path traces the perimeter/boundary of the lines rather than drawing a single stroked line.
 7. IMPLICIT GEOMETRY: When a path draws a simulated stroke, it has to draw one side, trace the point, and return along the other side. Correctly identify this "return" journey in the path commands instead of assuming it's a simple straight line.
-8. NEGATIVE SPACE & HOLES: If a path uses `evenodd` fill-rule or multiple `M`/`m` commands where one shape is inside another, it is cutting out a hole (negative space). Do NOT describe this as an overlapping shape on top of another; explicitly note the cutout/hole effect.
+8. NEGATIVE SPACE & HOLES: If a path uses \`evenodd\` fill-rule or multiple \`M\`/\`m\` commands where one shape is inside another, it is cutting out a hole (negative space). Do NOT describe this as an overlapping shape on top of another; explicitly note the cutout/hole effect.
 
 Here are the icons to process:\n\n`;
 
