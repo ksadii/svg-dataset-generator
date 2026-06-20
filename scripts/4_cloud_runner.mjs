@@ -29,7 +29,8 @@ if (shardArg) {
 const DATASET_FILE = path.join(process.cwd(), `dataset_chunk_${shardIndex}.jsonl`);
 
 // W chmurze klucz API podajemy przez zmienną środowiskową!
-const apiKeyEnv = process.env.NVIDIA_API_KEY;
+// Używamy dedykowanego klucza dla danego sharda jeśli istnieje, lub wspólnego
+const apiKeyEnv = process.env[`NVIDIA_API_KEY_${shardIndex}`] || process.env.NVIDIA_API_KEY;
 
 // ----------------------------------------------------
 // MANAGER KLUCZY
