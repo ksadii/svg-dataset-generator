@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="SVGq1kMG5Ij">
+      <path d="M4 1.34 20 12 4 22.67Z">
+        <animate attributeName="d" dur="0.4s" values="M12 12l0 0l0 0Z;M4 1.34l16 10.66l-16 10.67Z"/>
+      </path>
+      <path d="M12 6.67v10.67L4 12Z"/>
+    </mask>
+  </defs>
+  <path d="M0 0h24v24H0z" mask="url(#SVGq1kMG5Ij)"/>
+</svg>

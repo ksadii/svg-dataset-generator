@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path d="M.74 15.94c0 .17-.13.26-.26.26s-.26-.09-.26-.26c-.11-.63-.2-1.21-.22-1.79-.01-.57.04-1.15.21-1.78.02-.17.15-.25.28-.25s.26.08.28.25c.2.63.26 1.21.24 1.78S.88 15.3.74 15.94" transform-origin="0.74px 14.15px">
+    <animateTransform attributeName="transform" dur="1s" keyTimes="0;0.33;0.66;1" type="scale" values="1 0;1 1;1 0;1 1"/>
+  </path>
+  <path d="M2.43 0h-.77 1.02z" transform-origin="0.74px 14.15px">
+    <animateTransform attributeName="transform" begin="0.1s" dur="1s" keyTimes="0;0.33;0.66;1" type="scale" values="1 0;1 1;1 0;1 1"/>
+  </path>
+  <path d="M4.06 0h-.74 1.01z" transform-origin="0.74px 14.15px">
+    <animateTransform attributeName="transform" begin="0.2s" dur="1s" keyTimes="0;0.33;0.66;1" type="scale" values="1 0;1 1;1 0;1 1"/>
+  </path>
+  <path d="M5.75 0h-.77 1.01z" transform-origin="0.74px 14.15px">
+    <animateTransform attributeName="transform" begin="0.3s" dur="1s" keyTimes="0;0.33;0.66;1" type="scale" values="1 0;1 1;1 0;1 1"/>
+  </path>
+  <path d="M7.41 0h-.77 1.03z" transform-origin="0.74px 14.15px">
+    <animateTransform attributeName="transform" begin="0.4s" dur="1s" keyTimes="0;0.33;0.66;1" type="scale" values="1 0;1 1;1 0;1 1"/>
+  </path>
+  <path d="M9.07 0H8.3h1.02z" transform-origin="0.74px 14.15px">
+    <animateTransform attributeName="transform" begin="0.5s" dur="1s" keyTimes="0;0.33;0.66;1" type="scale" values="1 0;1 1;1 0;1 1"/>
+  </path>
+  <path d="M10.72 0h-.76 1z" transform-origin="0.74px 14.15px">
+    <animateTransform attributeName="transform" begin="0.6s" dur="1s" keyTimes="0;0.33;0.66;1" type="scale" values="1 0;1 1;1 0;1 1"/>
+  </path>
+  <path d="M12.8 16.28V8.01c.14-.09.32-.13.47-.18.41-.1.84-.14 1.26-.15.58 0 1.16.12 1.7.35a4.38 4.38 0 0 1 2.57 2.99l.27 1.23c.33-.1.66-.19 1-.29a2.2 2.2 0 0 1 2.24.56c.49.5.72 1.24.6 1.93-.07.39-.27.76-.54 1.05-.44.49-1.09.77-1.74.78z">
+    <animate attributeName="stroke-dashoffset" begin="0.7s" dur="0.5s" to="0"/>
+    <animate attributeName="fill-opacity" begin="1.3s" dur="0.4s" to="1"/>
+  </path>
+</svg>

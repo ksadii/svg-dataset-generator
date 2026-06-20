@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="SVGl2nz2crW">
+      <circle cx="8" cy="8" r="8" fill-opacity=".25" transform="matrix(0 -1 -1 0 22 20)"/>
+      <path stroke-opacity=".25" stroke-width=".6" d="M22.3 12a8.3 8.3 0 1 0-16.6 0 8.3 8.3 0 1 0 16.6 0"/>
+      <path stroke-width="1.2" d="M4.929 19.071a10 10 0 1 0 0-14.142"/>
+      <path d="m15 12 .469-.375.3.375-.3.375zm-12 .6a.6.6 0 1 1 0-1.2zm8.469-5.975 4 5-.937.75-4-5zm4 5.75-4 5-.937-.75 4-5zM15 12.6H3v-1.2h12z"/>
+    </mask>
+  </defs>
+  <path d="M0 0h24v24H0z" mask="url(#SVGl2nz2crW)"/>
+</svg>

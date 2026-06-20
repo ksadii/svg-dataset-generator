@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path d="M19 4H5a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1"/>
+  <path d="M15 9H9v6h6z"/>
+  <path fill-rule="evenodd" d="M7.455 1v3z" clip-rule="evenodd"/>
+  <path d="M7.455 1v3"/>
+  <path fill-rule="evenodd" d="M7.455 20v3z" clip-rule="evenodd"/>
+  <path d="M7.455 20v3"/>
+  <path fill-rule="evenodd" d="M12 1v3z" clip-rule="evenodd"/>
+  <path d="M12 1v3"/>
+  <path fill-rule="evenodd" d="M12 20v3z" clip-rule="evenodd"/>
+  <path d="M12 20v3"/>
+  <path fill-rule="evenodd" d="M16.545 1v3z" clip-rule="evenodd"/>
+  <path d="M16.545 1v3"/>
+  <path fill-rule="evenodd" d="M16.545 20v3z" clip-rule="evenodd"/>
+  <path d="M16.545 20v3"/>
+  <path fill-rule="evenodd" d="M1 7.455h3z" clip-rule="evenodd"/>
+  <path d="M1 7.455h3"/>
+  <path fill-rule="evenodd" d="M20 7.455h3z" clip-rule="evenodd"/>
+  <path d="M20 7.455h3"/>
+  <path fill-rule="evenodd" d="M1 12h3z" clip-rule="evenodd"/>
+  <path d="M1 12h3"/>
+  <path fill-rule="evenodd" d="M20 12h3z" clip-rule="evenodd"/>
+  <path d="M20 12h3"/>
+  <path fill-rule="evenodd" d="M1 16.545h3z" clip-rule="evenodd"/>
+  <path d="M1 16.545h3"/>
+  <path fill-rule="evenodd" d="M20 16.545h3z" clip-rule="evenodd"/>
+  <path d="M20 16.545h3"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="SVGw6EvLbLM">
+      <g stroke-width="1.2">
+        <circle cx="12" cy="12" r="8.4" stroke-opacity=".25"/>
+        <path stroke-linecap="square" stroke-linejoin="round" d="m16 8-8 8m0-8 8 8"/>
+      </g>
+    </mask>
+  </defs>
+  <path d="M0 0h24v24H0z" mask="url(#SVGw6EvLbLM)"/>
+</svg>

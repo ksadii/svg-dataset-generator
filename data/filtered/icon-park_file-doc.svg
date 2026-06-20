@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g stroke-width="4" transform="scale(.5)">
+    <path d="M10 38v6h28v-6m0-18v-6L30 4H10v16"/>
+    <path d="M28 4v10h10m-22-2h4"/>
+    <rect width="40" height="18" x="4" y="20" rx="2"/>
+    <path d="M10 25v8m0-8h2a4 4 0 0 1 4 4 4 4 0 0 1-4 4h-2"/>
+    <ellipse cx="24" cy="29" rx="3" ry="4"/>
+    <path d="M38 25h-2a4 4 0 0 0-4 4 4 4 0 0 0 4 4h2"/>
+  </g>
+</svg>

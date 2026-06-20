@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g stroke-width="4">
+    <path fill-rule="evenodd" d="M4 7.5h16L18.5 22h-13z" clip-rule="evenodd"/>
+    <path d="M10.001 12.501v5m4-5.001v4.999M6 7.5l8.162-6L18 7.5"/>
+  </g>
+</svg>

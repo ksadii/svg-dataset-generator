@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g transform="scale(.5)">
+    <path d="m12 24-8-4m4 2v-4m32 4v-4"/>
+    <circle cx="24" cy="10" r="6"/>
+    <ellipse cx="24" cy="30" rx="13" ry="14"/>
+    <circle cx="24" cy="26" r="2"/>
+    <circle cx="24" cy="31" r="2"/>
+    <circle cx="24" cy="36" r="2"/>
+    <path d="m44 20-8 4"/>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="SVGb0yIXcrl">
+      <path fill-opacity="0" stroke-dasharray="56" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 6a10.994 10.994 0 0 0 12.56 10.89C17.95 19.36 15.17 21 12 21a9 9 0 0 1-9-9c0-3.17 1.64-5.95 4.11-7.56C7.04 4.95 7 5.47 7 6">
+        <animate attributeName="stroke-dashoffset" dur="0.6s" values="56;0"/>
+        <animate attributeName="fill-opacity" begin="0.7s" dur="0.4s" to="1"/>
+      </path>
+      <path d="m15.22 6.03 2.53-1.94L14.56 4 13.5 1l-1.06 3-3.19.09 2.53 1.94-.91 3.06 2.63-1.81 2.63 1.81z" opacity="0">
+        <animate attributeName="opacity" begin="1.6s" dur="6s" keyTimes="0;0.1;0.4;0.5;1" repeatCount="indefinite" values="0;1;1;0;0"/>
+      </path>
+      <path d="M19.61 12.25 21.25 11l-2.06-.05L18.5 9l-.69 1.95-2.06.05 1.64 1.25-.59 1.98 1.7-1.17 1.7 1.17z" opacity="0">
+        <animate attributeName="opacity" begin="1.6s" dur="6s" keyTimes="0;0.2;0.3;0.6;0.7;1" repeatCount="indefinite" values="0;0;1;1;0;0"/>
+      </path>
+      <path d="M13.61 5.25 15.25 4l-2.06-.05L12.5 2l-.69 1.95L9.75 4l1.64 1.25-.59 1.98 1.7-1.17 1.7 1.17Z" opacity="0">
+        <animate attributeName="opacity" begin="4.6s" dur="6s" keyTimes="0;0.1;0.4;0.5;1" repeatCount="indefinite" values="0;1;1;0;0"/>
+      </path>
+      <path d="m20.83 9.73 1.88-1.44-2.37-.07L19.55 6l-.79 2.23-2.37.07 1.88 1.44-.68 2.27 1.95-1.34 1.95 1.34Z" opacity="0">
+        <animate attributeName="opacity" begin="4.6s" dur="6s" keyTimes="0;0.2;0.3;0.6;0.7;1" repeatCount="indefinite" values="0;0;1;1;0;0"/>
+      </path>
+      <path stroke-dasharray="28" stroke-dashoffset="28" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m3.515 2.1 18.384 18.385">
+        <animate attributeName="stroke-dashoffset" begin="1.2s" dur="0.4s" to="0"/>
+      </path>
+    </mask>
+  </defs>
+  <path d="M0 0h24v24H0z" mask="url(#SVGb0yIXcrl)"/>
+  <path d="m2.1 3.515 18.385 18.384">
+    <animate attributeName="stroke-dashoffset" begin="1.2s" dur="0.4s" to="0"/>
+  </path>
+</svg>

@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path d="M8 10h2v1.5H8zm2 2.5H8V14h2zM8 15h2v1.5H8zm5-5h-2v1.5h2zm-2 2.5h2V14h-2zm2 2.5h-2v1.5h2zm1-5h2v1.5h-2zm2 2.5h-2V14h2zM14 15h2v1.5h-2z"/>
+  <path fill-rule="evenodd" d="M15.5 3a1 1 0 0 0-1-1h-5a1 1 0 0 0-1 1H5v1h1v17H4.5a.5.5 0 1 0 0 1h15a.5.5 0 1 0 0-1H18V4h1V3zm-1 6a1 1 0 0 0 1-1V5.5H17V21h-1.5v-2h.5v-1H8v1h.5v2H7V5.5h1.5V8a1 1 0 0 0 1 1zm-3 12h1v-2h-1zM17 4v.5h-1.5V4zM7 4.5h1.5V4H7zm3 .5h1.5V3.5h1V5H14v1h-1.5v1.5h-1V6H10z" clip-rule="evenodd"/>
+</svg>

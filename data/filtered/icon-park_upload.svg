@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g transform="scale(.5)">
+    <mask id="SVGHdefabht" width="48" height="48" x="0" y="0" maskUnits="userSpaceOnUse">
+      <path d="M48 0H0v48h48z"/>
+    </mask>
+    <g stroke-linecap="round" stroke-linejoin="round" stroke-width="4" mask="url(#SVGHdefabht)">
+      <path d="M6 24.008V42h36V24m-9-9-9-9-9 9m8.992 17V6"/>
+    </g>
+  </g>
+</svg>

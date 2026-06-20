@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g transform="scale(.66667)">
+    <path d="M5 10h3.5V8H4.64A1.65 1.65 0 0 0 3 9.67V32h5.5v-2H5Z"/>
+    <ellipse cx="18.01" cy="25.99" rx="1.8" ry="1.79"/>
+    <path d="M13.5 9.21h9v1.6h-9z"/>
+    <path d="M24 10.49V30H12V6h10.5a7.5 7.5 0 0 1 .28-2h-11.1A1.68 1.68 0 0 0 10 5.68V32h16V12.34a7.5 7.5 0 0 1-2-1.85m7 2.94V30h-3.5v2H33V12.87a7.5 7.5 0 0 1-2 .56"/>
+    <circle cx="30" cy="6" r="5"/>
+    <path d="M0 0h36v36H0z"/>
+  </g>
+</svg>

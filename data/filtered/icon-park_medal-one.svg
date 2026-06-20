@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g stroke-width="4" transform="scale(.5)">
+    <path d="m6 6 10 12M42 6 32 18M31 4l-5 12M17 4l5 12"/>
+    <circle cx="24" cy="30" r="14"/>
+    <circle cx="24" cy="30" r="7"/>
+  </g>
+</svg>

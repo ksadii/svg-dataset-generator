@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path d="M12 3 9.65 8.76l-6.21.46 4.76 4.02-1.49 6.04L12 16Z">
+    <animate attributeName="fill-opacity" begin="0.5s" dur="0.5s" values="0;1"/>
+  </path>
+  <path d="M12 3 9.65 8.76l-6.21.46 4.76 4.02-1.49 6.04L12 16m0-13 2.35 5.76 6.21.46-4.76 4.02 1.49 6.04L12 16">
+    <animate attributeName="stroke-dashoffset" dur="0.5s" values="36;0"/>
+  </path>
+</svg>

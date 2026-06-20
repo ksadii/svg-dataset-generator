@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="SVGefFVDeAe">
+      <g stroke-linecap="round" stroke-linejoin="round">
+        <g stroke-dasharray="8" stroke-dashoffset="8" stroke-width="2">
+          <path d="M8 6H2">
+            <animate attributeName="stroke-dashoffset" begin="0.6s" dur="0.2s" to="0"/>
+          </path>
+          <path d="M8 10H2">
+            <animate attributeName="stroke-dashoffset" begin="0.8s" dur="0.2s" to="0"/>
+          </path>
+          <path d="M8 14H2">
+            <animate attributeName="stroke-dashoffset" begin="1s" dur="0.2s" to="0"/>
+          </path>
+          <path d="M8 18H2">
+            <animate attributeName="stroke-dashoffset" begin="1.2s" dur="0.2s" to="0"/>
+          </path>
+        </g>
+        <path stroke-width="4" d="M18 12c0-3.31-3.5-6.25-8.25-6.25C9.25 5.75 8 8.5 8 12s1.25 6.25 1.75 6.25C14.5 18.25 18 15.31 18 12"/>
+        <g stroke-width="2">
+          <path stroke-dasharray="40" d="M18 12c0-3.31-3.5-6.25-8.25-6.25C9.25 5.75 8 8.5 8 12s1.25 6.25 1.75 6.25C14.5 18.25 18 15.31 18 12">
+            <animate attributeName="stroke-dashoffset" dur="0.5s" values="40;0"/>
+          </path>
+          <path stroke-dasharray="28" stroke-dashoffset="28" d="m4.222 2.808 18.385 18.384">
+            <animate attributeName="stroke-dashoffset" begin="1.4s" dur="0.4s" to="0"/>
+          </path>
+        </g>
+      </g>
+    </mask>
+  </defs>
+  <path d="M0 0h24v24H0z" mask="url(#SVGefFVDeAe)"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <path d="m2.808 4.222 18.384 18.385">
+      <animate attributeName="stroke-dashoffset" begin="1.4s" dur="0.4s" to="0"/>
+    </path>
+    <path d="M22 8v4">
+      <animate attributeName="stroke-dashoffset" begin="1.8s" dur="0.2s" to="0"/>
+    </path>
+    <path d="M22 16v.01">
+      <animate attributeName="stroke-dashoffset" begin="2s" dur="0.2s" to="0"/>
+    </path>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g transform="scale(.92308)">
+    <defs>
+      <mask id="SVG5deJdeOc">
+        <path d="M0 0h26v26H0z"/>
+        <path d="M9.732 13.64a1 1 0 1 1 1.536-1.28l5 6a1 1 0 1 1-1.536 1.28z"/>
+        <path d="M11.268 13.64a1 1 0 1 1-1.536-1.28l5-6a1 1 0 1 1 1.536 1.28z"/>
+      </mask>
+    </defs>
+    <circle cx="13" cy="13" r="13" mask="url(#SVG5deJdeOc)"/>
+  </g>
+</svg>

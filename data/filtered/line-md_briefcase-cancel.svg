@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="SVGZiCXgbRM">
+      <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+        <path stroke-dasharray="64" d="M9 7h11c.55 0 1 .45 1 1v11c0 .55-.45 1-1 1H4c-.55 0-1-.45-1-1V8c0-.55.45-1 1-1Z">
+          <animate attributeName="stroke-dashoffset" dur="0.6s" values="64;0"/>
+        </path>
+        <path stroke-dasharray="16" stroke-dashoffset="16" d="M9 7V4c0-.55.45-1 1-1h4c.55 0 1 .45 1 1v3">
+          <animate attributeName="stroke-dashoffset" begin="0.6s" dur="0.3s" to="0"/>
+        </path>
+      </g>
+      <path d="M18.5 11c4.14 0 7.5 3.36 7.5 7.5S22.64 26 18.5 26 11 22.64 11 18.5s3.36-7.5 7.5-7.5" opacity="0">
+        <set attributeName="opacity" begin="1s" to="1"/>
+      </path>
+    </mask>
+  </defs>
+  <path d="M0 0h24v24H0z" mask="url(#SVGZiCXgbRM)"/>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <path d="M18.5 14c2.48 0 4.5 2.02 4.5 4.5S20.98 23 18.5 23 14 20.98 14 18.5s2.02-4.5 4.5-4.5">
+      <animate attributeName="stroke-dashoffset" begin="1s" dur="0.4s" to="0"/>
+    </path>
+    <path d="m16 16 5 5">
+      <animate attributeName="stroke-dashoffset" begin="1.4s" dur="0.2s" to="0"/>
+    </path>
+  </g>
+</svg>

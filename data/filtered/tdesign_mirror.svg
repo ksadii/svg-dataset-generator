@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <path id="SVGcz36tc4C" d="M8 8.5v9H3zm8 0v9h5z"/>
+  </defs>
+  <use href="#SVGcz36tc4C"/>
+  <path d="M12 3v18"/>
+  <use stroke-linecap="square" stroke-width="2" href="#SVGcz36tc4C"/>
+</svg>

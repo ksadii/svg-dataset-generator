@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path d="M18 21v-1.5h1.5V21zm-4.5-3v-1.5H15V18zm0 4.5h3V21H15v-1.5h-1.5zm6-3v-3H21v3zm1.5 0h1.5v3h-3V21H21zM19.5 15v-1.5h3v3H21V15zM18 15h-1.5v3H15v1.5h3zm-4.5 0v-1.5h3V15zm-9 1.5h3v3h-3z"/>
+  <path d="M10.5 22.5h-9v-9h9ZM3 21h6v-6H3ZM16.5 4.5h3v3h-3z"/>
+  <path d="M22.5 10.5h-9v-9h9ZM15 9h6V3h-6ZM4.5 4.5h3v3h-3z"/>
+  <path d="M10.5 10.5h-9v-9h9ZM3 9h6V3H3Z"/>
+</svg>

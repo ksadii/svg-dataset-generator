@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g transform="scale(.92308)">
+    <defs>
+      <mask id="SVGIqeX2sGG">
+        <path d="M0 0h26v26H0z"/>
+        <path d="m19.32 15.116-6-5-.64.768 6 5z"/>
+        <path d="m18.68 15.884-6-5c-.512-.427.128-1.195.64-.768l6 5c.512.427-.128 1.195-.64.768"/>
+        <path d="m7.32 15.884 6-5-.64-.768-6 5z"/>
+        <path d="m6.68 15.116 6-5c.512-.427 1.152.341.64.768l-6 5c-.512.427-1.152-.341-.64-.768"/>
+      </mask>
+    </defs>
+    <circle cx="13" cy="13" r="13" mask="url(#SVGIqeX2sGG)"/>
+  </g>
+</svg>

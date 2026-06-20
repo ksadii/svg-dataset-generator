@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="SVGMxc5dc3l">
+      <g stroke-linecap="round" stroke-linejoin="round">
+        <path stroke-width="1.5" d="M3.25 22.25h17.5" opacity=".33"/>
+        <g stroke-width="2">
+          <path d="M7 6V3" opacity=".33"/>
+          <path d="M5 8v11h14V8" opacity=".6"/>
+        </g>
+        <path stroke-width="4" d="M12 16v4.5M12 3l8.5 5.5"/>
+        <path stroke-width="2" d="m12 3 8.5 5.5" opacity=".6"/>
+        <path stroke-width="4" d="M12 3 3.5 8.5"/>
+        <g stroke-width="2">
+          <path d="M12 3 3.5 8.5" opacity=".6"/>
+          <path d="M12 11.5v9"/>
+        </g>
+      </g>
+      <circle cx="12" cy="11.5" r="3.5"/>
+    </mask>
+  </defs>
+  <path d="M0 0h24v24H0z" mask="url(#SVGMxc5dc3l)"/>
+  <circle cx="12" cy="11.5" r="1.5"/>
+</svg>

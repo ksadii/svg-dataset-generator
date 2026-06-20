@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="SVG9LXuEA4n">
+      <g stroke-dasharray="24" stroke-linecap="round" stroke-linejoin="round">
+        <path stroke-width="2" d="m2 13.5 4 4L16.75 6.75">
+          <animate attributeName="stroke-dashoffset" dur="0.5s" values="24;0"/>
+        </path>
+        <path stroke-dashoffset="24" stroke-width="6" d="m7.5 13.5 4 4L22.25 6.75">
+          <animate attributeName="stroke-dashoffset" begin="0.5s" dur="0.3s" to="0"/>
+        </path>
+      </g>
+    </mask>
+  </defs>
+  <path d="M0 0h24v24H0z" mask="url(#SVG9LXuEA4n)"/>
+  <path d="m7.5 13.5 4 4L22.25 6.75">
+    <animate attributeName="stroke-dashoffset" begin="0.5s" dur="0.3s" to="0"/>
+  </path>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g transform="scale(.92308)">
+    <defs>
+      <mask id="SVGKsLYvdgS">
+        <path d="M0 0h26v26H0z"/>
+        <path d="M8 14a1 1 0 1 1 0-2h10a1 1 0 1 1 0 2z"/>
+      </mask>
+    </defs>
+    <circle cx="13" cy="13" r="13" mask="url(#SVGKsLYvdgS)"/>
+  </g>
+</svg>

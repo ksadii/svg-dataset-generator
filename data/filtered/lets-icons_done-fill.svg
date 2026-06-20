@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <mask id="SVGDM1w6dIU" width="21" height="19" x=".774" y="2.367" maskUnits="userSpaceOnUse">
+    <path d="M.774 2.367h21v19h-21z"/>
+    <path fill-rule="evenodd" d="M18.774 6.633 9.167 18.375 4.4 14.8l1.2-1.6 3.233 2.425 8.393-10.258z" clip-rule="evenodd"/>
+  </mask>
+  <path d="M18.774 6.633 9.167 18.375 4.4 14.8l1.2-1.6 3.233 2.425 8.393-10.258z" clip-rule="evenodd" mask="url(#SVGDM1w6dIU)"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 2.857h5.714v5.714"/>
+    <path d="M9.714 2.857Q4 7.72 4 12.571t3.429 8.572m12.571 0h-5.714v-5.714"/>
+    <path d="M14.286 21.143Q20 16.28 20 11.429t-3.429-8.572"/>
+  </g>
+</svg>

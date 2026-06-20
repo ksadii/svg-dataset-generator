@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="SVGK4au95sq">
+      <g stroke-linecap="round" stroke-width="1.2">
+        <path d="m17.652 5.58-5.438 9.063a.25.25 0 0 1-.428 0L6.348 5.58a.25.25 0 0 1 .293-.366l5.28 1.76a.25.25 0 0 0 .158 0l5.28-1.76a.25.25 0 0 1 .293.366"/>
+        <path stroke-opacity=".25" d="M4 19h5m6 0h5"/>
+      </g>
+    </mask>
+  </defs>
+  <path d="M0 0h24v24H0z" mask="url(#SVGK4au95sq)"/>
+</svg>

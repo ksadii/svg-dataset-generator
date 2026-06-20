@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path fill-rule="evenodd" d="M10 12h12z" clip-rule="evenodd"/>
+  <path d="M10 12h12"/>
+  <path fill-rule="evenodd" d="M10 19h12z" clip-rule="evenodd"/>
+  <path d="M10 19h12"/>
+  <path fill-rule="evenodd" d="M10 5h12z" clip-rule="evenodd"/>
+  <path d="M10 5h12M2 17h4v4H2zm0-7h4v4H2zm0-7h4v4H2z"/>
+</svg>

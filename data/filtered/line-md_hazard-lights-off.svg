@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="SVG3ekFsV0l">
+      <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+        <path stroke-dasharray="28" d="m12 10 4 7H8Z">
+          <animate attributeName="stroke-dashoffset" dur="0.4s" values="28;0"/>
+        </path>
+        <path d="m12 4 9.25 16H2.75Z" opacity="0">
+          <set attributeName="opacity" begin="0.4s" to="1"/>
+          <animate attributeName="d" begin="0.4s" dur="0.2s" values="M12 10l4 7h-8Z;M12 4l9.25 16h-18.5Z"/>
+        </path>
+        <path stroke-dasharray="28" stroke-dashoffset="28" d="m4.222 2.808 18.385 18.384">
+          <animate attributeName="stroke-dashoffset" begin="0.6s" dur="0.4s" to="0"/>
+        </path>
+      </g>
+    </mask>
+  </defs>
+  <path d="M0 0h24v24H0z" mask="url(#SVG3ekFsV0l)"/>
+  <path d="m2.808 4.222 18.384 18.385">
+    <animate attributeName="stroke-dashoffset" begin="0.6s" dur="0.4s" to="0"/>
+  </path>
+</svg>

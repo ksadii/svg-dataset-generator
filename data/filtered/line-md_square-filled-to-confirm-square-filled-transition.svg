@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="SVGcr8mMbku">
+      <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+        <path d="M4 12V5c0-.55.45-1 1-1h14c.55 0 1 .45 1 1v14c0 .55-.45 1-1 1H5c-.55 0-1-.45-1-1Z"/>
+        <path stroke-dasharray="14" d="m8 12 3 3 5-5">
+          <animate attributeName="stroke-dashoffset" dur="0.2s" values="14;0"/>
+        </path>
+      </g>
+    </mask>
+  </defs>
+  <path d="M0 0h24v24H0z" mask="url(#SVGcr8mMbku)"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g transform="scale(.5)">
+    <g clip-path="url(#healthiconsSquareSmallNegative0)">
+      <path fill-rule="evenodd" d="M0 0h48v48H0zm13 12a1 1 0 0 0-1 1v22a1 1 0 0 0 1 1h22a1 1 0 0 0 1-1V13a1 1 0 0 0-1-1z" clip-rule="evenodd"/>
+    </g>
+    <defs>
+      <clipPath id="healthiconsSquareSmallNegative0">
+        <path d="M0 0h48v48H0z"/>
+      </clipPath>
+    </defs>
+  </g>
+</svg>

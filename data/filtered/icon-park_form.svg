@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g transform="scale(.5)">
+    <rect width="40" height="32" x="4" y="8" rx="2"/>
+    <path fill-rule="evenodd" d="M4 29h40z" clip-rule="evenodd"/>
+    <path d="M4 29h40"/>
+    <path fill-rule="evenodd" d="M4 19h40z" clip-rule="evenodd"/>
+    <path d="M4 19h40"/>
+    <path fill-rule="evenodd" d="M17 40V19z" clip-rule="evenodd"/>
+    <path d="M17 40V19"/>
+    <path fill-rule="evenodd" d="M4 38V17z" clip-rule="evenodd"/>
+    <path d="M4 38V17"/>
+    <path fill-rule="evenodd" d="M44 38V17z" clip-rule="evenodd"/>
+    <path d="M44 38V17"/>
+    <path fill-rule="evenodd" d="M31 40V19z" clip-rule="evenodd"/>
+    <path d="M31 40V19M9 40h30"/>
+  </g>
+</svg>

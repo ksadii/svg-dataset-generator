@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g fill-rule="evenodd">
+    <path d="M8.571 5.143h6.858a2.286 2.286 0 0 1 2.285 2.286v10.285A2.286 2.286 0 0 1 15.43 20H8.57a2.286 2.286 0 0 1-2.285-2.286V7.43A2.286 2.286 0 0 1 8.57 5.143m-2.285 5.714h11.428"/>
+    <g transform="translate(5.714 4.571)scale(1.14286)">
+      <circle cx="2.5" cy="7.5" r="1"/>
+      <circle cx="4.5" cy="7.5" r="1"/>
+      <circle cx="6.5" cy="7.5" r="1"/>
+      <circle cx="8.5" cy="7.5" r="1"/>
+      <circle cx="2.5" cy="9.5" r="1"/>
+      <circle cx="4.5" cy="9.5" r="1"/>
+      <circle cx="6.5" cy="9.5" r="1"/>
+      <circle cx="8.5" cy="9.5" r="1"/>
+      <circle cx="2.5" cy="11.5" r="1"/>
+      <circle cx="4.5" cy="11.5" r="1"/>
+      <circle cx="6.5" cy="11.5" r="1"/>
+      <circle cx="8.5" cy="11.5" r="1"/>
+    </g>
+  </g>
+</svg>

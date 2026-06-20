@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path d="M9 20.5S3 13.5 3 9c0-3.31 2.69-6 6-6s6 2.69 6 6c0 4.5-6 11.5-6 11.5">
+    <animate attributeName="stroke-dashoffset" dur="0.6s" values="48;0"/>
+  </path>
+  <circle cx="9" cy="9">
+    <animate attributeName="r" begin="0.6s" dur="0.2s" to="2.5"/>
+  </circle>
+  <path d="M16 18h6">
+    <animate attributeName="stroke-dashoffset" begin="0.9s" dur="0.2s" to="0"/>
+  </path>
+</svg>

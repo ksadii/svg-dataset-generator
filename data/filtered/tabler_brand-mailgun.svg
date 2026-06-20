@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <path id="SVGSD8t0Sim" d="M11 12a1 1 0 1 0 2 0 1 1 0 1 0-2 0"/>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <path d="M17 12a2 2 0 1 0 4 0 9 9 0 1 0-2.987 6.697"/>
+    <path d="M7 12a5 5 0 1 0 10 0 5 5 0 1 0-10 0"/>
+    <use href="#SVGSD8t0Sim"/>
+    <use href="#SVGSD8t0Sim"/>
+  </g>
+</svg>

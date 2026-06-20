@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <circle cx="12" cy="12" r="10" transform="rotate(180 12 12)"/>
+  <circle cx="12" cy="12" r="10" transform="rotate(180 12 12)"/>
+  <path d="M16.5 12H12m0 0H7.5m4.5 0V7.5m0 4.5v4.5"/>
+</svg>

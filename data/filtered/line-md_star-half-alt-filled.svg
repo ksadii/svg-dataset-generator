@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path d="M12 3 9.65 8.76l-6.21.46 4.76 4.02-1.49 6.04L12 16Z">
+    <animate attributeName="fill-opacity" begin="0.5s" dur="0.4s" to="1"/>
+  </path>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <path d="M12 3 9.65 8.76l-6.21.46 4.76 4.02-1.49 6.04L12 16">
+      <animate attributeName="stroke-dashoffset" dur="0.5s" values="34;0"/>
+    </path>
+    <path d="M12 3v13">
+      <animate attributeName="stroke-dashoffset" dur="0.5s" values="16;0"/>
+    </path>
+  </g>
+</svg>

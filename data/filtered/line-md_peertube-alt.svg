@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path d="M12 6.67 20 12l-8 5.34Z">
+    <animate attributeName="d" dur="0.4s" values="M12 6.67l0 5.33l0 5.34Z;M12 6.67l8 5.33l-8 5.34Z"/>
+  </path>
+  <path d="m8 9.34 4-2.67L4 12Z">
+    <animate attributeName="d" begin="0.2s" dur="0.4s" to="M4 1.34l8 5.33l-8 5.33Z"/>
+  </path>
+  <path d="m4 12 8 5.34-4-2.67Z">
+    <animate attributeName="d" begin="0.4s" dur="0.4s" to="M4 12l8 5.34l-8 5.33Z"/>
+  </path>
+</svg>

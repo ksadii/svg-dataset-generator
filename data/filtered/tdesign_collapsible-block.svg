@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <path id="SVGigIxTbSU" d="m4 3 2 2 2-2zm15 2-2-2-2 2z"/>
+  </defs>
+  <use href="#SVGigIxTbSU"/>
+  <use stroke-linecap="square" stroke-width="2" href="#SVGigIxTbSU"/>
+  <path d="M3 11h10M3 16h18M3 21h18"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="SVGifujUciD">
+      <g stroke-width="1.2">
+        <circle cx="12" cy="12" r="9" stroke-opacity=".25"/>
+        <path stroke-linecap="round" d="M16 16 8 8"/>
+      </g>
+    </mask>
+  </defs>
+  <path d="M0 0h24v24H0z" mask="url(#SVGifujUciD)"/>
+</svg>

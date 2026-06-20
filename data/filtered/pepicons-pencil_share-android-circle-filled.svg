@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g transform="scale(.92308)">
+    <defs>
+      <mask id="SVGoxoDbbJh">
+        <path d="M0 0h26v26H0z"/>
+        <path fill-rule="evenodd" d="M8 15.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5m0-4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3m9-1a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5m0-4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3m0 14a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5m0-4a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3" clip-rule="evenodd"/>
+        <path d="m9.754 12.18-.508-.86 5.5-3.25.508.86zM15 17.878l.479-.878-5.5-3-.479.878z"/>
+      </mask>
+    </defs>
+    <circle cx="13" cy="13" r="13" mask="url(#SVGoxoDbbJh)"/>
+  </g>
+</svg>

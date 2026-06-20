@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g stroke-width="4" transform="scale(.5)">
+    <ellipse cx="24" cy="20" rx="15" ry="16"/>
+    <path d="M24 14v22m6-1.331A14.15 14.15 0 0 1 24 36a14.2 14.2 0 0 1-6-1.331M24 36v8m0-22 6-6m-6 13-6-6"/>
+  </g>
+</svg>

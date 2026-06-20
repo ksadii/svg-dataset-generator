@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="SVGrSIt9gkv">
+      <path fill-opacity="0" stroke-dasharray="42" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18s-5.14-6-5.14-9.86C6.86 5.3 9.16 3 12 3s5.14 2.3 5.14 5.14C17.14 12 12 18 12 18">
+        <animate attributeName="stroke-dashoffset" dur="0.5s" values="42;0"/>
+        <animate attributeName="fill-opacity" begin="0.5s" dur="0.4s" to="1"/>
+      </path>
+      <circle cx="12" cy="8.143">
+        <animate attributeName="r" begin="1s" dur="0.2s" to="2.5"/>
+      </circle>
+    </mask>
+  </defs>
+  <path d="M0 0h24v24H0z" mask="url(#SVGrSIt9gkv)"/>
+</svg>

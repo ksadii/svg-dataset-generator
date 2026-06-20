@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="SVGbM9xrexz">
+      <path d="M5 6c0-2 2 0 6.5 0S19 4 19 6v1c0 1.5-2 2-6.5 2S5 9 5 7z"/>
+      <path d="M4 4h16v5H4Z">
+        <animate attributeName="d" begin="0.4s" dur="0.4s" to="M4 4h0v5h0Z"/>
+      </path>
+    </mask>
+    <mask id="SVG7b0ZLcJT">
+      <path fill-opacity=".3" d="M10.13 18.15c-.09-.86-.72-6.17-.72-6.17s1.94.33 3.1-.25c1.16-.57 2.48-.73 2.48-.73s-.58 6.96-.63 7.46-.9.84-1.4.84h-1.72c-.5 0-1.02-.3-1.11-1.15"/>
+      <path d="M8 10h8v10H8Z">
+        <animate attributeName="d" begin="1s" dur="0.4s" to="M8 10h8v0h-8Z"/>
+      </path>
+    </mask>
+  </defs>
+  <g stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <path d="M7.5 10.5s.83 6.93 1 8.5 1.5 2 2.5 2h2c1.5 0 2.88-1.14 3-2 .13-.86 1-12 1-12">
+      <animate attributeName="stroke-dashoffset" dur="0.4s" values="32;0"/>
+    </path>
+    <path d="M8 4c1.1-.57 2-1 4-1s4.5.5 4.5 3">
+      <animate attributeName="stroke-dashoffset" begin="0.8s" dur="0.2s" to="0"/>
+    </path>
+  </g>
+  <path d="M0 0h24v24H0z" mask="url(#SVGbM9xrexz)"/>
+  <path d="M0 0h24v24H0z" mask="url(#SVG7b0ZLcJT)"/>
+</svg>

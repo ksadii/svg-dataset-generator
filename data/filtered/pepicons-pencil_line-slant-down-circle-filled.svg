@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g transform="scale(.92308)">
+    <defs>
+      <mask id="SVGpPOHTduC">
+        <path d="M0 0h26v26H0z"/>
+        <path fill-rule="evenodd" d="M3.454 3.454a.5.5 0 0 1 .707 0l18.385 18.385a.5.5 0 0 1-.707.707L3.454 4.16a.5.5 0 0 1 0-.707" clip-rule="evenodd"/>
+      </mask>
+    </defs>
+    <circle cx="13" cy="13" r="13" mask="url(#SVGpPOHTduC)"/>
+  </g>
+</svg>

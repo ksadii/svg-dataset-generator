@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <mask id="SVGWYspacAb">
+      <path stroke-dasharray="46" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.64 19.36a8.98 8.98 0 0 1 0-12.72 8.98 8.98 0 0 1 12.72 0 8.98 8.98 0 0 1 0 12.72">
+        <animate attributeName="stroke-dashoffset" dur="0.5s" values="46;0"/>
+      </path>
+    </mask>
+  </defs>
+  <path d="M0 0h24v24H0z" mask="url(#SVGWYspacAb)"/>
+</svg>

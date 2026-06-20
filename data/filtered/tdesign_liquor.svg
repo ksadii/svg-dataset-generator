@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <path id="SVGOxs2SMJE" d="m19.5 2.5 2 2L17 9v4l-8.293 8.293a1 1 0 0 1-1.414 0l-4.586-4.586a1 1 0 0 1 0-1.414L11 7h4z"/>
+    <path id="SVGgtxS5biG" d="m9 9 6 6-4 4-6-6z"/>
+  </defs>
+  <use href="#SVGOxs2SMJE"/>
+  <use href="#SVGgtxS5biG"/>
+  <g stroke-width="2">
+    <use href="#SVGOxs2SMJE"/>
+    <use href="#SVGgtxS5biG"/>
+  </g>
+  <path d="M9.998 13.998h.004v.004h-.004z"/>
+</svg>

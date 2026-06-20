@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g fill-rule="evenodd">
+    <path d="M5.143 2.857h13.714a2.286 2.286 0 0 1 2.286 2.286v13.714a2.286 2.286 0 0 1-2.286 2.286H5.143a2.286 2.286 0 0 1-2.286-2.286V5.143a2.286 2.286 0 0 1 2.286-2.286M2.857 7.43h18.286"/>
+    <g transform="translate(2.286 2.286)scale(1.14286)">
+      <circle cx="8.5" cy="8.5" r="1"/>
+      <circle cx="4.5" cy="8.5" r="1"/>
+      <circle cx="12.5" cy="8.5" r="1"/>
+      <circle cx="8.5" cy="12.5" r="1"/>
+      <circle cx="4.5" cy="12.5" r="1"/>
+      <circle cx="12.5" cy="12.5" r="1"/>
+    </g>
+  </g>
+</svg>

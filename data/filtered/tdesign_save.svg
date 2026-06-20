@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <path id="SVGhOKll5Tg" d="M12 3H7v4h5zM7 21h10v-6H7z"/>
+  </defs>
+  <path d="M3 3h13l5 5v13H3z"/>
+  <use href="#SVGhOKll5Tg"/>
+  <use stroke-width="2" href="#SVGhOKll5Tg"/>
+  <path d="M3 3h13l5 5v13H3z"/>
+</svg>

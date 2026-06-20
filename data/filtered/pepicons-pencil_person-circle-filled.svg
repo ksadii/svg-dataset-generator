@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g transform="scale(.92308)">
+    <defs>
+      <mask id="SVGtNFTGbXd">
+        <path d="M0 0h26v26H0z"/>
+        <g stroke-linecap="round" transform="translate(3 3)">
+          <circle cx="9.5" cy="5.5" r="3"/>
+          <path d="M15 16.5v-2c0-3.098-2.495-6-5.5-6S4 11.402 4 14.5v2"/>
+        </g>
+      </mask>
+    </defs>
+    <circle cx="13" cy="13" r="13" mask="url(#SVGtNFTGbXd)"/>
+  </g>
+</svg>

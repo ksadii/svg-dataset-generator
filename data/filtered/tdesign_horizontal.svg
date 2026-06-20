@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <path id="SVGpeEDfYMB" d="M3 11h18v10H3zm0-8h18v4H3z"/>
+  </defs>
+  <use href="#SVGpeEDfYMB"/>
+  <use stroke-width="2" href="#SVGpeEDfYMB"/>
+</svg>

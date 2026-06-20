@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10"/>
+  <path fill-rule="evenodd" d="M15.5 3.5V12z" clip-rule="evenodd"/>
+  <path d="M15.5 3.5V12"/>
+  <path fill-rule="evenodd" d="m8.318 3.318 7.07 7.071z" clip-rule="evenodd"/>
+  <path d="m8.318 3.318 7.07 7.071"/>
+  <path fill-rule="evenodd" d="M3.5 8.5H12z" clip-rule="evenodd"/>
+  <path d="M3.5 8.5H12"/>
+  <path fill-rule="evenodd" d="m10.182 8.818-7.07 7.071z" clip-rule="evenodd"/>
+  <path d="m10.182 8.818-7.07 7.071"/>
+  <path fill-rule="evenodd" d="M8.5 12.5V21z" clip-rule="evenodd"/>
+  <path d="M8.5 12.5V21"/>
+  <path fill-rule="evenodd" d="m8.818 13.818 7.07 7.071z" clip-rule="evenodd"/>
+  <path d="m8.818 13.818 7.07 7.071"/>
+  <path fill-rule="evenodd" d="M12 15.5h9z" clip-rule="evenodd"/>
+  <path d="M12 15.5h9"/>
+  <path fill-rule="evenodd" d="m21.182 8.318-7.07 7.071z" clip-rule="evenodd"/>
+  <path d="m21.182 8.318-7.07 7.071M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7"/>
+</svg>

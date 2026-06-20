@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g transform="scale(.5)">
+    <path d="M10 6a2 2 0 0 1 2-2h24a2 2 0 0 1 2 2v36a2 2 0 0 1-2 2H12a2 2 0 0 1-2-2zm7 6h14"/>
+    <circle cx="17" cy="21" r="2"/>
+    <circle cx="17" cy="27" r="2"/>
+    <circle cx="17" cy="33" r="2"/>
+    <circle cx="24" cy="21" r="2"/>
+    <circle cx="24" cy="27" r="2"/>
+    <circle cx="24" cy="33" r="2"/>
+    <circle cx="31" cy="21" r="2"/>
+    <circle cx="31" cy="27" r="2"/>
+    <circle cx="31" cy="33" r="2"/>
+  </g>
+</svg>

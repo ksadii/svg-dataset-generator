@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <path id="SVGaHRT4j7Q" d="M18 3H6v5h12zm0 13H6v5h12z"/>
+  </defs>
+  <use href="#SVGaHRT4j7Q"/>
+  <use stroke-width="2" href="#SVGaHRT4j7Q"/>
+  <path d="M3 12h18"/>
+</svg>

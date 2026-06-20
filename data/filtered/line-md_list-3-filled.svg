@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <g fill-opacity="0" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke-dasharray="28">
+      <path d="M9.5 5c0-.83.67-1.5 1.5-1.5h8c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5h-8c-.83 0-1.5-.67-1.5-1.5">
+        <animate attributeName="stroke-dashoffset" dur="0.4s" values="28;0"/>
+        <animate attributeName="fill-opacity" begin="1.5s" dur="0.4s" to="1"/>
+      </path>
+      <path d="M9.5 12c0-.83.67-1.5 1.5-1.5h8c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5h-8c-.83 0-1.5-.67-1.5-1.5">
+        <animate attributeName="stroke-dashoffset" begin="0.5s" dur="0.4s" to="0"/>
+        <animate attributeName="fill-opacity" begin="1.5s" dur="0.4s" to="1"/>
+      </path>
+      <path d="M9.5 19c0-.83.67-1.5 1.5-1.5h8c.83 0 1.5.67 1.5 1.5s-.67 1.5-1.5 1.5h-8c-.83 0-1.5-.67-1.5-1.5">
+        <animate attributeName="stroke-dashoffset" begin="1s" dur="0.4s" to="0"/>
+        <animate attributeName="fill-opacity" begin="1.5s" dur="0.4s" to="1"/>
+      </path>
+    </g>
+    <g stroke-dasharray="12" stroke-dashoffset="12">
+      <path d="M3.5 5c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5S5.83 6.5 5 6.5 3.5 5.83 3.5 5">
+        <animate attributeName="stroke-dashoffset" begin="0.3s" dur="0.2s" to="0"/>
+        <animate attributeName="fill-opacity" begin="1.5s" dur="0.4s" to="1"/>
+      </path>
+      <path d="M3.5 12c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5">
+        <animate attributeName="stroke-dashoffset" begin="0.8s" dur="0.2s" to="0"/>
+        <animate attributeName="fill-opacity" begin="1.5s" dur="0.4s" to="1"/>
+      </path>
+      <path d="M3.5 19c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5-.67 1.5-1.5 1.5-1.5-.67-1.5-1.5">
+        <animate attributeName="stroke-dashoffset" begin="1.3s" dur="0.2s" to="0"/>
+        <animate attributeName="fill-opacity" begin="1.5s" dur="0.4s" to="1"/>
+      </path>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <defs>
+    <path id="SVGmXkTueIg" d="M3 3v18h7V3zm11 0v18h7V3z"/>
+  </defs>
+  <use href="#SVGmXkTueIg"/>
+  <use stroke-width="2" href="#SVGmXkTueIg"/>
+</svg>
